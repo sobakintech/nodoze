@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Nodoze</string>
+    <string name="keeping_awake">Keeping your screen on</string>
+    <string name="toggle_on">Keep screen on</string>
+    <string name="toggle_off">Stop keeping screen on</string>
+    <string name="setup_body">Tap the icon to keep your screen on, or add the Quick Settings tile.</string>
+    <string name="setup_manual">To add the tile yourself, open Quick Settings, tap the edit button and drag Nodoze in.</string>
+    <string name="ready_body">Tap the icon or Quick Settings tile to keep your screen on.</string>
+    <string name="active_body">Keeping your screen on. Tap again or lock your phone to stop.</string>
+    <string name="add_tile">Add to Quick Settings</string>
+    <string name="info">About</string>
+    <string name="info_version">Version %1$s</string>
+    <string name="info_summary">Keeps your screen awake with no extra permissions. Turns off automatically when you lock your phone.</string>
+    <string name="battery_title">Battery settings</string>
+    <string name="battery_subtitle">Set battery usage to Unrestricted if your phone stops Nodoze early</string>
+    <string name="source_title">Source code</string>
+    <string name="source_subtitle">github.com/sobakintech/nodoze</string>
+    <string name="source_url">https://github.com/sobakintech/nodoze</string>
+</resources>
